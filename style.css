@@ -1,0 +1,214 @@
+:root {
+  --bg: #f6f7fb;
+  --text: #222;
+  --muted: #6b7280;
+  --card: #fff;
+  --primary: #2563eb;
+  --danger: #ef4444;
+  --border: #e5e7eb;
+  --shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  --radius: 12px;
+  --radius-sm: 10px;
+  --pad: 12px;
+  --gap: 12px;
+  --font: 16px/1.35 system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", sans-serif;
+}
+
+* { box-sizing: border-box }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font: var(--font);
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: #111827;
+  color: #fff;
+  padding: var(--pad) calc(var(--pad) + 4px);
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 220px 1fr 1.1fr;
+  gap: var(--gap);
+  padding: var(--gap);
+  height: calc(100vh - 56px);
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: var(--pad);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: #374151;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.menu .btn {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: #f9fafb;
+  border-radius: var(--radius-sm);
+  color: inherit;
+  text-decoration: none;
+  text-align: left;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+
+.menu .btn:hover {
+  background: #eef2ff;
+}
+
+.menu .btn.act {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.btn-ghost {
+  display: inline-block;
+  text-decoration: none;
+  color: #111;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  background: #f3f4f6;
+  border-radius: 8px;
+  transition: background .15s ease;
+}
+
+.btn-ghost:hover {
+  background: #e5e7eb;
+}
+
+.list {
+  overflow: auto;
+  border: 1px solid #eee;
+  border-radius: var(--radius-sm);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  text-decoration: none;
+  color: #111;
+  transition: background .15s ease;
+}
+
+.row:hover {
+  background: #f9fafb;
+}
+
+.row.sel {
+  background: #eef2ff;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.label {
+  color: #374151;
+  font-size: 13px;
+}
+
+.mt {
+  margin-top: 6px;
+}
+
+.box {
+  max-height: 180px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.check {
+  display: block;
+  margin: 4px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+button.primary,
+button.danger {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #fff;
+  cursor: pointer;
+  transition: filter .15s ease;
+}
+
+button.primary {
+  background: var(--primary);
+}
+
+button.danger {
+  background: var(--danger);
+}
+
+button.primary:hover,
+button.danger:hover {
+  filter: brightness(0.95);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid var(--border);
+  padding: 6px 8px;
+  text-align: left;
+}
